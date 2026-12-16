@@ -24,9 +24,9 @@
 <link rel="apple-touch-icon" href="img/icon-192.png">
 <link rel="preload" href="fonts/DustySans-Semibold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/DustySans-Regular.woff2" as="font" type="font/woff2" crossorigin>
-<!-- Self-contained on purpose: no fonts, scripts, cookies or trackers from anywhere else. The one
-     thing from another server is the trailer, from YouTube (youtube-nocookie.com), and only once
-     the visitor presses play (the privacy page says so). Texts by the PMM; images and fonts come
+<!-- Self-contained on purpose: no fonts, scripts, cookies or trackers from anywhere else, with two
+     exceptions: Google Analytics, only once the visitor accepts it (consent.js), and the trailer,
+     from YouTube (youtube-nocookie.com), only once they press play (the privacy page says both). Texts by the PMM; images and fonts come
      from tools/site/build.py. docs/WEBSITE.md says how the page is made and published. -->
 <script type="application/ld+json">
 {
@@ -1114,6 +1114,7 @@
 <footer>
   <nav aria-label="Legal and contact">
     <a href="privacy/">Privacy policy</a>
+    <a href="privacy/#website" data-cookie-settings>Cookie settings</a>
     <a href="mailto:support@nerobeinteractive.com">support@nerobeinteractive.com</a>
     <a href="https://drive.google.com/drive/folders/1QT3mwflf4RoGb3SFRL40bCQCw44YaGWK?usp=sharing" target="_blank" rel="noopener">Press kit</a>
   </nav>
@@ -1551,5 +1552,6 @@
   }));
 })();
 </script>
+<script src="consent.js" data-measure></script>
 </body>
 </html>

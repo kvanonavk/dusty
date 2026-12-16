@@ -13,7 +13,8 @@
 <link rel="apple-touch-icon" href="../img/icon-192.png">
 <link rel="preload" href="../fonts/DustySans-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../fonts/DustySans-Semibold.woff2" as="font" type="font/woff2" crossorigin>
-<!-- Self-contained on purpose: no fonts, scripts, cookies or trackers from anywhere else.
+<!-- Self-contained on purpose: no fonts, scripts, cookies or trackers from anywhere else. Analytics
+     never runs here; ../consent.js only changes the visitor's answer for the homepage.
      Edit only here; docs/PRIVACY_POLICY.md says what must stay in sync, docs/WEBSITE.md how it's
      published. Its look follows the homepage's (fonts and logo from ../fonts and ../img). -->
 <style>
@@ -88,7 +89,7 @@
 <a class="home" href="../"><picture><source type="image/avif" srcset="../img/logo-560.avif"><img src="../img/logo-560.webp" width="560" height="252" alt="Dusty home"></picture></a>
 
 <h1>Dusty Privacy Policy</h1>
-<p class="dim">Effective 13 November 2026 · Last updated 15 December 2026</p>
+<p class="dim">Effective 13 November 2026 · Last updated 17 December 2026</p>
 
 <section class="summary" aria-labelledby="summary">
   <h2 id="summary">Summary</h2>
@@ -101,10 +102,12 @@
     <li>Camera images are analysed as they come in and then discarded. They are
       <strong>never saved or sent</strong>. The only picture Dusty keeps is one photo of each tool
       you add, on your headset.</li>
-    <li>No ads, no analytics, no tracking, and no account with us. We don't sell or share personal
-      data.</li>
-    <li>We receive personal data only when you <strong>contact us</strong> (what you write, and
-      anything you choose to attach) or ask to join a test of Dusty.</li>
+    <li>Dusty has no ads, no analytics, no tracking, and no account with us. We don't sell or share
+      personal data.</li>
+    <li>Our website's homepage uses <strong>Google Analytics, only if you accept it</strong> there.
+      It has nothing to do with the app (section 3, "Our website").</li>
+    <li>Apart from that, we receive personal data only when you <strong>contact us</strong> (what you
+      write, and anything you choose to attach) or ask to join a test of Dusty.</li>
     <li>Dusty uses Meta's services for its licence check, achievements and that backup. From Meta,
       Dusty gets <strong>the ID of your Meta account in Dusty</strong> (Meta's "User ID") and
       <strong>the list of your Dusty achievements</strong>, and uses them only for achievements.
@@ -146,7 +149,7 @@
   Ukraine ("we", "us"). We are responsible for the personal data described in this policy (the
   "controller", in the words of the EU and UK General Data Protection Regulation, GDPR). Write to us
   at <a href="mailto:support@nerobeinteractive.com">support@nerobeinteractive.com</a>.</p>
-<p>This policy covers the Dusty app and this page. Meta runs the Meta Horizon Store, your Meta
+<p>This policy covers the Dusty app and our website, dusty.nerobeinteractive.com. Meta runs the Meta Horizon Store, your Meta
   account and the headset itself, and is responsible for those under the
   <a href="https://www.meta.com/legal/privacy-policy/">Meta Privacy Policy</a>.</p>
 
@@ -243,11 +246,36 @@
   (Dusty's version, headset model, system version and where in Dusty's code it happened), and we
   use them only to run and fix Dusty. Meta collects these under its own privacy policy.</p>
 
-<h3>This page</h3>
-<p>This page is hosted on GitHub Pages. It uses no cookies, analytics or trackers. GitHub logs
-  visitors' IP addresses for security, under the
+<h3 id="website">Our website</h3>
+<p>Our website (the homepage and this page) is hosted on GitHub Pages. GitHub logs visitors' IP
+  addresses for security, under the
   <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub
   Privacy Statement</a>. We don't receive those logs.</p>
+<p><strong>Google Analytics, only if you accept it.</strong> The homepage asks whether we may count
+  your visit. Until you press <em>Accept</em>, nothing is loaded from Google Analytics and it sets no
+  cookies. If you decline, the homepage works just the same. If you accept, Google Analytics collects
+  for us:</p>
+<ul>
+  <li>the pages you see, how far you scroll, the links you press (for example, to the Store), and
+    when;</li>
+  <li>the site or search that brought you to us;</li>
+  <li>your browser, device type, screen size and language;</li>
+  <li>your rough location (country, region or city), which Google works out from your IP address.
+    Google Analytics doesn't store the address or show it to us;</li>
+  <li>a random number in cookies named <em>_ga</em> and <em>_ga_</em> with more letters after it, to
+    tell a returning visitor from a new one. The cookies last up to two years.</li>
+</ul>
+<p>We use this only to see how people find and use our homepage, and to improve it. We see
+  statistics, not who you are. We keep Google's advertising features off. Google handles this data
+  for us as
+  <a href="https://policies.google.com/technologies/partner-sites">Google explains here</a>.</p>
+<p>You can change your mind at any time:
+  <a href="#website" data-cookie-settings>Cookie settings</a>, here or at the foot of the homepage.
+  <em>Decline</em> stops Google Analytics and deletes its cookies. Your browser remembers your answer
+  for a year, then the homepage asks again. If your browser sends a Global Privacy Control signal, we
+  take it as a no and don't ask.</p>
+<p>Google Analytics never runs on this page, or in Dusty itself. What you do in the app is never
+  part of it.</p>
 <p>Dusty's homepage can play the trailer from YouTube. Nothing is loaded from YouTube until you
   press play. When you do, the player comes from YouTube (Google), which then receives your IP
   address and may store data in your browser, under
@@ -368,6 +396,8 @@
     contract with you.</li>
   <li><strong>Statistics and crash reports from Meta:</strong> our legitimate interest in keeping
     Dusty working.</li>
+  <li><strong>Google Analytics on our homepage:</strong> your consent, which you can withdraw at any
+    time in <a href="#website" data-cookie-settings>Cookie settings</a>.</li>
   <li><strong>Test sign-ups:</strong> our legitimate interest in running the test you asked to
     join.</li>
   <li><strong>Records the law requires us to keep</strong>, if any: our legal obligations.</li>
@@ -379,8 +409,10 @@
   <li><strong>Tally</strong> stores contact form answers for us, as our processor, and may use them
     only to provide its service to us.</li>
   <li><strong>Our email providers</strong> carry and store emails we send and receive, as our processors.</li>
+  <li><strong>Google</strong> (Google Analytics) handles the homepage's visitor statistics for us, as
+    our processor, if you accept them.</li>
   <li><strong>Meta</strong> and <strong>GitHub</strong> run their own services, described above,
-    under their own privacy policies. So does <strong>Google</strong> (YouTube), if you play the
+    under their own privacy policies. So does <strong>YouTube</strong> (Google), if you play the
     trailer on the homepage.</li>
   <li>We would disclose data if the law required it, for example a valid court order.</li>
   <li>If Dusty ever passed to another developer, this policy would go with it, and we would tell you
@@ -389,7 +421,7 @@
 <p>We don't sell, rent or share personal data with anyone else.</p>
 
 <h2 id="transfers">9. International transfers</h2>
-<p>Tally stores form answers in the European Union. Some services we use (Meta, GitHub, YouTube,
+<p>Tally stores form answers in the European Union. Some services we use (Meta, GitHub, Google,
   our email providers and some of Tally's providers) may handle data in other countries, including the United
   States. Where that happens, they protect it with the safeguards the GDPR requires, such as the
   European Commission's Standard Contractual Clauses or the EU–US Data Privacy Framework.</p>
@@ -406,6 +438,9 @@
   <li><strong>Messages and attachments:</strong> as long as needed to deal with them, and no longer
     than 12 months after our last exchange, unless the law requires us to keep them longer. Tally
     clears deleted answers from its backups within 90 days.</li>
+  <li><strong>Google Analytics data from our homepage:</strong> data tied to a visitor's random number
+    is deleted after 14 months at most. Totals, which are about no one in particular, may be kept
+    longer.</li>
   <li><strong>Test sign-ups:</strong> until the test ends or you leave it.</li>
   <li><strong>Statistics and crash reports:</strong> kept by Meta under its own policy.</li>
 </ul>
@@ -413,7 +448,7 @@
 <h2 id="delete">11. Deleting your data</h2>
 <p>Wherever you live, you can have your data deleted, and it never costs anything. Most of it only
   you can reach, so you delete it yourself, as described below. For what we can delete (your
-  achievements and messages you sent us), write to
+  achievements, messages you sent us and homepage statistics), write to
   <a href="mailto:support@nerobeinteractive.com">support@nerobeinteractive.com</a>: we do it
   within one month.</p>
 <ul>
@@ -428,6 +463,10 @@
   <li><strong>Messages you sent us:</strong> write to
     <a href="mailto:support@nerobeinteractive.com">support@nerobeinteractive.com</a>, from the address you wrote from or with
     enough detail for us to find your message, and we will delete it within one month.</li>
+  <li><strong>Google Analytics on our homepage:</strong> press <em>Decline</em> in
+    <a href="#website" data-cookie-settings>Cookie settings</a> to stop it and delete its cookies in
+    your browser. To have what was collected deleted too, first send us the value of your
+    <em>_ga</em> cookie: it is the only way to find your data.</li>
   <li><strong>Achievements:</strong> these belong to your Meta account, and Meta manages them.
     Deleting Dusty's data doesn't remove them there, so Dusty shows them again when it starts. To
     have us remove them from your account: note the ID Dusty shows under <em>About → Privacy</em>,
@@ -443,7 +482,7 @@
 <h2 id="rights">12. Your rights</h2>
 <p>Wherever you live, you can ask us what personal data we hold about you, and ask us to correct or
   delete it. Since nearly everything stays on your headset, this in practice concerns only messages
-  you sent us and your achievements.</p>
+  you sent us, your achievements and, if you accepted them, our homepage's statistics.</p>
 <p>In the European Economic Area, the UK or Switzerland, you also have the right to restrict or
   object to our use of your data, to get a copy in a portable format, and to complain to the data
   protection authority where you live or work.</p>
@@ -454,8 +493,8 @@
   delete personal information, and to opt out of its sale, sharing or use for targeted ads. We don't
   sell or share personal information, as those words are defined in California law, or use it for
   targeted ads. We won't treat you differently for using your rights.</p>
-<p>Dusty and this page don't track you, so there is nothing for a Do Not Track or Global Privacy
-  Control signal to turn off. We make no automated decisions about you.</p>
+<p>Dusty doesn't track you. Our homepage measures visits only if you accept, and takes a Global Privacy
+  Control signal from your browser as a no. We make no automated decisions about you.</p>
 <p>To use any of these rights, write to <a href="mailto:support@nerobeinteractive.com">support@nerobeinteractive.com</a>. We
   answer within one month, and may ask you to show the message is yours, for example by writing
   from the same email address.</p>
@@ -498,5 +537,6 @@
 </footer>
 
 </main>
+<script src="../consent.js"></script>
 </body>
 </html>
